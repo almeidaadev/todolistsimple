@@ -1,0 +1,39 @@
+@import url(reset.css);
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container_task {
+    margin-top: -20rem;
+    background: #faeeee;
+    color: #000;
+
+    max-width: 500px;
+    width: 100%;
+    border-radius: 4px;
+    min-height: 200px;
+}
+.container_task h1 {
+    text-align: center;
+}
+
+.container_task form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container_task .tasks .field_task {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 1rem;
+}
+
+span {
+    cursor: pointer;
+}
